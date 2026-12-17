@@ -1,0 +1,71 @@
+Rows 5350; mature (2000-2015) 4079; partial (2016-2020) 1271
+Blank AV rows set to 0 (never played): 513
+
+Curve forms (mature classes):
+                 form  params  weighted_SSE    AIC     V1    V9   V15   V26   V55   V79  V115
+stretched exponential       3       82176.0 1483.5  64.29 49.68 44.25 37.13 25.74 19.99 14.31
+stretched exp + floor       4       82169.0 1485.5  63.92 49.73 44.32 37.19 25.74 19.96 14.26
+  exponential + floor       3       85554.0 1493.8  55.58 49.48 45.39 38.87 26.33 19.61 13.37
+           log-linear       2       91319.0 1508.5  77.99 48.82 42.03 34.73 24.78 19.97 14.98
+            power law       2      207944.0 1719.2 100.65 42.29 34.57 27.83 20.71 17.95 15.48
+
+Chosen: stretched exponential a=64.2915 b=0.06485 c=0.6636
+
+Pick values:
+ pick  curve_AV  moving_avg_AV  JJ_points  curve_rel_15  JJ_rel_15
+    9    49.684         49.608       1350         1.123      1.286
+   15    44.246         45.233       1050         1.000      1.000
+   26    37.130         37.761        700         0.839      0.667
+   55    25.744         25.960        350         0.582      0.333
+   79    19.991         20.222        195         0.452      0.186
+  115    14.307         13.068         64         0.323      0.061
+
+Base case r=25%: {"hold": 44.25, "down_received": 57.73, "down_surplus": 13.48, "up_received": 49.68, "up_given": 75.68, "up_surplus": -26.0}
+JJ pricing: {"offer1_give": 1050, "offer1_get_undiscounted": 1050, "offer1_get_one_round_lower": 855, "offer2_get": 1350, "offer2_give_undiscounted": 1309}
+
+Break-evens: {"gap_15_minus_26": 7.116, "breakeven_discount_rate": 2.618, "breakeven_share_of_avg_55": 0.276, "breakeven_2027_slot_at_base_r": 173.476, "hold_player_premium_needed": 0.305, "hold_player_must_play_like_pick": 3.149, "offer2_value_needed_at_9": 75.683, "offer2_premium_needed_at_9": 0.523, "offer2_premium_needed_if_future_free": 0.293}
+
+Discount-rate grid:
+ discount_rate  down_surplus  up_surplus
+          0.00         18.63      -28.86
+          0.10         16.29      -27.56
+          0.25         13.48      -26.00
+          0.50         10.05      -24.09
+          1.00          5.76      -21.71
+          2.00          1.47      -19.32
+2027 slot grid:
+ slot_2027_R2  down_surplus
+           40         17.49
+           45         16.02
+           50         14.69
+           55         13.48
+           60         12.37
+           64         11.55
+
+Robustness (surplus as % of #15 value):
+                                                  variant    V15  V26_over_V15  V9_over_V15  down_surplus_pct_of_15  up_surplus_pct_of_15
+               Base: wAV, mature 2000-2015, stretched exp 44.246         0.839        1.123                   0.305                -0.588
+             wAV, all 21 classes, unadjusted (biased low) 43.178         0.838        1.127                   0.304                -0.594
+wAV, all classes, partial classes rescaled to mature mean 43.537         0.838        1.126                   0.305                -0.596
+                      wAV winsorized at 99th pct (mature) 43.416         0.846        1.114                   0.320                -0.610
+                                 Seasons started (mature)  6.078         0.854        1.099                   0.325                -0.585
+               11-pick moving average, no functional form 45.233         0.835        1.097                   0.294                -0.581
+
+Bootstrap: {"n": 2000.0, "down_p05": 12.161, "down_p50": 13.518, "down_p95": 14.874, "P_down_gt_0": 1.0, "up_p05": -27.917, "up_p95": -24.13, "P_up_gt_0": 0.0, "be_r_p05": 2.16}
+
+Hit rates:
+         band   n  mean_av  P_5plus_starts  P_probowl  P_bust_av_lt_10
+   picks 6-12 112   46.786           0.643      0.527            0.071
+  picks 12-18 112   46.107           0.679      0.491            0.080
+  picks 22-30 144   37.417           0.521      0.361            0.139
+  picks 45-65 336   26.616           0.354      0.190            0.286
+  picks 70-90 336   18.878           0.232      0.098            0.485
+picks 105-125 336   13.982           0.131      0.065            0.565
+Positional:
+                     group   n  mean_av  P_5plus_starts  P_probowl  P_bust_av_lt_10  sd_av
+ Edge (DE/OLB), picks 1-12  24    49.21            0.58       0.54             0.17  36.41
+Edge (DE/OLB), picks 13-32  47    40.38            0.62       0.26             0.13  27.03
+ All positions, picks 1-12 192    52.14            0.69       0.55             0.06  32.49
+All positions, picks 13-32 320    40.42            0.58       0.38             0.10  26.93
+            QB, picks 1-12  27    67.96            0.67       0.56             0.04  44.85
+           QB, picks 13-32  16    45.94            0.31       0.25             0.12  53.52

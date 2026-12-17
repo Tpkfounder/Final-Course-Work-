@@ -1,0 +1,15 @@
+input,low,high,note
+subscription,240000.0,240000.0,"$ per year, vendor quote"
+setup_hours,40.0,160.0,"one-time; vendor scenario says 40-80, high end doubles it for QA checks"
+eng_rate,75.0,125.0,"$ per hour, loaded (internal or contractor)"
+maint_hours_per_week,4.0,6.0,vendor scenario
+maint_weeks_year1,40.0,40.0,weeks running after Q1 setup
+maint_weeks_steady,52.0,52.0,weeks
+analyst_fte,0.5,1.0,share of one analyst on tracking work (1.0 = new hire)
+analyst_cost,85000.0,110000.0,"$ per FTE-year, loaded"
+head_fte,0.05,0.1,head of analytics oversight
+head_cost,140000.0,140000.0,"$ per FTE-year, loaded"
+storage_gb,100.0,1500.0,parquet only (low) to raw XML kept (high)
+storage_rate,0.023,0.023,"$ per GB-month, standard cloud object storage"
+compute_tooling,4000.0,25000.0,"$ per year: warehouse/query compute, notebooks, BI seats"
+event_feed_offset,-80000.0,-80000.0,$ per year if MeridianTrack events replace the current feed

@@ -1,0 +1,47 @@
+rows 155,579, fourth downs 16,301  (0s)
+WP surrogate holdout: {'n_train': 49881, 'n_test': 12327, 'rmse': 0.015871085577184002, 'mae': 0.010139950573689606}
+conv extra yards 6.60, kickoff spot 70.2
+state checks [model, actual, n]: {'punt_model_vs_actual_next_wp': [0.4466761997228191, 0.4459312662329881, 6558], 'fg_make_model_vs_actual_next_wp': [0.5493716323948297, 0.5513295835019753, 2496], 'go_fail_model_vs_actual_next_wp': [0.36415925943266086, 0.36346785150359523, 648], 'go_success_model_vs_actual_next_wp': [0.5069993892705976, 0.5025153959166657, 841]}
+grid built (19s)
+bootstrap done (223s)
+EP cross-check: {'agree_share_all_cells': 0.8644927536231884, 'agree_share_weighted': 0.8612844267977563}
+cost: {
+ "framing": "WP gained per 17-game season by following the new chart instead of the legacy chart, at the league's real 2022-2025 fourth downs (Q1-Q4, outside the last 2:00 of each half, score within 16)",
+ "n_plays": 12299,
+ "team_games": 2278,
+ "decisions_per_season": 91.78358208955223,
+ "decisions_that_differ_per_season": 32.48507462686567,
+ "base_wins_per_season": 0.6586588286545327,
+ "boot_p05": 0.5773119904936965,
+ "boot_p95": 0.7258781516983929,
+ "haircut_5pts": 0.4419711523556355,
+ "clear_cells_only": 0.587225282030734,
+ "play_level_optimum_vs_legacy": 0.8201388939024451,
+ "league_actual_vs_new_chart": 0.3596105081686361,
+ "by_switch": [
+  {
+   "leg_new": "PUNT -> GO",
+   "n": 2127,
+   "wp_total": 47.36396856675674,
+   "per_team_season": 0.35346245199072196,
+   "n_per_team_season": 15.873134328358208
+  },
+  {
+   "leg_new": "FG -> GO",
+   "n": 1652,
+   "wp_total": 32.15882257492337,
+   "per_team_season": 0.23999121324569678,
+   "n_per_team_season": 12.328358208955224
+  },
+  {
+   "leg_new": "PUNT -> FG",
+   "n": 574,
+   "wp_total": 8.737491898027258,
+   "per_team_season": 0.06520516341811387,
+   "n_per_team_season": 4.283582089552239
+  }
+ ],
+ "range_low": 0.4419711523556355,
+ "range_high": 0.7258781516983929
+}
+done (268s)

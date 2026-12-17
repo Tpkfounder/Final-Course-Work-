@@ -1,0 +1,319 @@
+{
+  "schema_checks": {
+    "tracking_rows": 8888,
+    "tracking_cols": 14,
+    "event_rows": 24,
+    "frames": 404,
+    "players_every_frame": true,
+    "timestamp_equals_frame_over_10": true,
+    "positions_missing": 0,
+    "within_pitch": true,
+    "event_id_missing_rows": 2288,
+    "ball_matches_event_start_end": true
+  },
+  "qa": {
+    "gk_mean_x": {
+      "TEAM_A": -45.6,
+      "TEAM_B": 43.8
+    },
+    "shots": [
+      {
+        "event_id": "E0006",
+        "possession_id": "M001_P001",
+        "team_id": "TEAM_A",
+        "end_x": 52.5,
+        "outcome": "on_target",
+        "expected_goal_x": 52.5,
+        "direction_ok": true
+      },
+      {
+        "event_id": "E0012",
+        "possession_id": "M001_P002",
+        "team_id": "TEAM_B",
+        "end_x": 52.5,
+        "outcome": "off_target",
+        "expected_goal_x": -52.5,
+        "direction_ok": false
+      },
+      {
+        "event_id": "E0019",
+        "possession_id": "M001_P003",
+        "team_id": "TEAM_A",
+        "end_x": 52.5,
+        "outcome": "goal",
+        "expected_goal_x": 52.5,
+        "direction_ok": true
+      }
+    ],
+    "team_b_goal_kick_x": -50.0,
+    "teleports_over_3m_per_frame": 86,
+    "teleport_max_m": 95.1,
+    "teleports_by_team": {
+      "TEAM_B": 45,
+      "TEAM_A": 41
+    },
+    "median_speed_raw": 9.8,
+    "median_speed_smooth": 4.4,
+    "share_frames_over_sprint_cap_raw": 0.361
+  },
+  "poc": [
+    {
+      "event_id": "E0001",
+      "possession_id": "M001_P001",
+      "passer": "A06",
+      "receiver": "A07",
+      "start_x": -15,
+      "start_y": 2,
+      "end_x": -8.0,
+      "end_y": -12,
+      "metres_forward": 7.0,
+      "pass_length_m": 15.7,
+      "goal_side_before": 7,
+      "goal_side_after": 7,
+      "defenders_bypassed": 0,
+      "space_at_arrival_m": 8.5,
+      "pressure_on_passer_m": 7.7
+    },
+    {
+      "event_id": "E0003",
+      "possession_id": "M001_P001",
+      "passer": "A07",
+      "receiver": "A09",
+      "start_x": 4,
+      "start_y": -15,
+      "end_x": 18.0,
+      "end_y": -18,
+      "metres_forward": 14.0,
+      "pass_length_m": 14.3,
+      "goal_side_before": 7,
+      "goal_side_after": 4,
+      "defenders_bypassed": 3,
+      "space_at_arrival_m": 8.1,
+      "pressure_on_passer_m": 1.4
+    },
+    {
+      "event_id": "E0005",
+      "possession_id": "M001_P001",
+      "passer": "A09",
+      "receiver": "A10",
+      "start_x": 30,
+      "start_y": -18,
+      "end_x": 35.0,
+      "end_y": 0,
+      "metres_forward": 5.0,
+      "pass_length_m": 18.7,
+      "goal_side_before": 4,
+      "goal_side_after": 0,
+      "defenders_bypassed": 4,
+      "space_at_arrival_m": 5.3,
+      "pressure_on_passer_m": 1.5
+    },
+    {
+      "event_id": "E0014",
+      "possession_id": "M001_P003",
+      "passer": "A04",
+      "receiver": "A06",
+      "start_x": -42,
+      "start_y": 5,
+      "end_x": -15.0,
+      "end_y": 2,
+      "metres_forward": 27.0,
+      "pass_length_m": 27.2,
+      "goal_side_before": 10,
+      "goal_side_after": 7,
+      "defenders_bypassed": 3,
+      "space_at_arrival_m": 7.0,
+      "pressure_on_passer_m": 11.9
+    },
+    {
+      "event_id": "E0016",
+      "possession_id": "M001_P003",
+      "passer": "A06",
+      "receiver": "A11",
+      "start_x": -5,
+      "start_y": -3,
+      "end_x": 22.0,
+      "end_y": 18,
+      "metres_forward": 27.0,
+      "pass_length_m": 34.2,
+      "goal_side_before": 7,
+      "goal_side_after": 4,
+      "defenders_bypassed": 3,
+      "space_at_arrival_m": 5.9,
+      "pressure_on_passer_m": 10.3
+    },
+    {
+      "event_id": "E0018",
+      "possession_id": "M001_P003",
+      "passer": "A11",
+      "receiver": "A10",
+      "start_x": 38,
+      "start_y": 15,
+      "end_x": 42.0,
+      "end_y": -3,
+      "metres_forward": 4.0,
+      "pass_length_m": 18.4,
+      "goal_side_before": 0,
+      "goal_side_after": 0,
+      "defenders_bypassed": 0,
+      "space_at_arrival_m": 7.3,
+      "pressure_on_passer_m": 5.9
+    }
+  ],
+  "spearman_fwd_vs_bypassed": 0.282,
+  "key_pass": "E0005",
+  "robustness": {
+    "E0005_arrives_behind_all_outfield_in_all_settings": true,
+    "E0005_bypassed_range": [
+      0,
+      4
+    ],
+    "E0005_bypassed_at_least_2_when_buffer_le_1m": true,
+    "E0018_bypassed_always_0": true,
+    "E0014_E0016_always_3": true
+  },
+  "scale": {
+    "sample_seconds": 40.4,
+    "sample_rows": 8888,
+    "csv_bytes_per_row": 74.8,
+    "parquet_bytes_per_row_sample": 8.0,
+    "match_minutes": 96,
+    "entities": 23,
+    "matches_per_season": 380,
+    "seasons": 4,
+    "parquet_bytes_per_row": 20,
+    "raw_xml_multiple": 8,
+    "rows_per_match": 1324800,
+    "rows_per_season": 503424000,
+    "total_rows_4_seasons": 2013696000,
+    "parquet_gb_4_seasons": 40.27392,
+    "csv_gb_4_seasons": 150.6,
+    "raw_xml_gb_4_seasons": 1205.0
+  },
+  "cost_inputs": {
+    "subscription": {
+      "low": 240000,
+      "high": 240000,
+      "note": "$ per year, vendor quote"
+    },
+    "setup_hours": {
+      "low": 40,
+      "high": 160,
+      "note": "one-time; vendor scenario says 40-80, high end doubles it for QA checks"
+    },
+    "eng_rate": {
+      "low": 75,
+      "high": 125,
+      "note": "$ per hour, loaded (internal or contractor)"
+    },
+    "maint_hours_per_week": {
+      "low": 4,
+      "high": 6,
+      "note": "vendor scenario"
+    },
+    "maint_weeks_year1": {
+      "low": 40,
+      "high": 40,
+      "note": "weeks running after Q1 setup"
+    },
+    "maint_weeks_steady": {
+      "low": 52,
+      "high": 52,
+      "note": "weeks"
+    },
+    "analyst_fte": {
+      "low": 0.5,
+      "high": 1.0,
+      "note": "share of one analyst on tracking work (1.0 = new hire)"
+    },
+    "analyst_cost": {
+      "low": 85000,
+      "high": 110000,
+      "note": "$ per FTE-year, loaded"
+    },
+    "head_fte": {
+      "low": 0.05,
+      "high": 0.1,
+      "note": "head of analytics oversight"
+    },
+    "head_cost": {
+      "low": 140000,
+      "high": 140000,
+      "note": "$ per FTE-year, loaded"
+    },
+    "storage_gb": {
+      "low": 100,
+      "high": 1500,
+      "note": "parquet only (low) to raw XML kept (high)"
+    },
+    "storage_rate": {
+      "low": 0.023,
+      "high": 0.023,
+      "note": "$ per GB-month, standard cloud object storage"
+    },
+    "compute_tooling": {
+      "low": 4000,
+      "high": 25000,
+      "note": "$ per year: warehouse/query compute, notebooks, BI seats"
+    },
+    "event_feed_offset": {
+      "low": -80000,
+      "high": -80000,
+      "note": "$ per year if MeridianTrack events replace the current feed"
+    }
+  },
+  "cost": {
+    "low": {
+      "year1_lines": {
+        "Subscription": 240000,
+        "Setup engineering (ingestion, storage, query patterns)": 3000,
+        "Pipeline maintenance": 12000,
+        "Analyst time to use the data": 42500.0,
+        "Head of analytics oversight": 7000.0,
+        "Storage": 27.599999999999998,
+        "Compute and tooling": 4000
+      },
+      "steady_lines": {
+        "Subscription": 240000,
+        "Setup engineering (ingestion, storage, query patterns)": 0,
+        "Pipeline maintenance": 15600,
+        "Analyst time to use the data": 42500.0,
+        "Head of analytics oversight": 7000.0,
+        "Storage": 27.599999999999998,
+        "Compute and tooling": 4000
+      },
+      "year1_total": 308527.6,
+      "steady_total": 309127.6,
+      "internal_year1": 68527.59999999998,
+      "internal_steady": 69127.59999999998,
+      "year1_net_of_event_swap": 228527.59999999998,
+      "steady_net_of_event_swap": 229127.59999999998
+    },
+    "high": {
+      "year1_lines": {
+        "Subscription": 240000,
+        "Setup engineering (ingestion, storage, query patterns)": 20000,
+        "Pipeline maintenance": 30000,
+        "Analyst time to use the data": 110000.0,
+        "Head of analytics oversight": 14000.0,
+        "Storage": 414.0,
+        "Compute and tooling": 25000
+      },
+      "steady_lines": {
+        "Subscription": 240000,
+        "Setup engineering (ingestion, storage, query patterns)": 0,
+        "Pipeline maintenance": 39000,
+        "Analyst time to use the data": 110000.0,
+        "Head of analytics oversight": 14000.0,
+        "Storage": 414.0,
+        "Compute and tooling": 25000
+      },
+      "year1_total": 439414.0,
+      "steady_total": 428414.0,
+      "internal_year1": 199414.0,
+      "internal_steady": 188414.0,
+      "year1_net_of_event_swap": 359414.0,
+      "steady_net_of_event_swap": 348414.0
+    }
+  }
+}

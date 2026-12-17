@@ -1,0 +1,68 @@
+Subject profile (hypothetical composite): {'age': 31, 'last_IP': 217.7, 'min_IP_last3': 201.7, 'min_GS_last3': 32, 'IP_3yr': 637.7}
+
+Comparable rows: 3460  target years 1990-2019  pitchers 855
+next_season_status: {'played_mlb': 3262, 'gap_year': 106, 'no_mlb_return': 92}
+Check: 2249 rows have their t+1 row in the file; GS_next matches that row's GS in 2249 of 2249; IP_next within 0.05 IP in 2249 (IP_next is rounded to 1 decimal)
+Filled blank next-season fields with 0 for 198 non-played rows; blanks left: 0
+Check: rows with 25+ next starts whose t+1 row is missing inside a 2-yr window: 0 (should be 0)
+
+=== COHORT BASE RATES (outcome: 25+ GS in each season of the window) ===
+Reference: all starters age 29-33
+   1-yr: 60.3%  (616/1021, 405 pitchers)  95% CI 57.3%-63.3%
+   2-yr: 38.4%  (364/949, 381 pitchers)  95% CI 35.3%-41.5%
+   3-yr: 24.4%  (215/880, 361 pitchers)  95% CI 21.7%-27.4%
+   1-yr mix: {'1 Available (25+ GS)': 616, '2 Partial (<25 GS)': 355, '3 Missed season (returned later)': 24, '4 No MLB return': 26}  median IP next 168
+   first qualifying season per pitcher: 60.2% (n=405)
+A: Age 30-32, 200+ IP this season
+   1-yr: 75.7%  (159/210, 134 pitchers)  95% CI 69.5%-81.0%
+   2-yr: 54.1%  (106/196, 126 pitchers)  95% CI 47.1%-60.9%
+   3-yr: 37.2%  (68/183, 119 pitchers)  95% CI 30.5%-44.4%
+   1-yr mix: {'1 Available (25+ GS)': 159, '2 Partial (<25 GS)': 50, '3 Missed season (returned later)': 1}  median IP next 198
+   first qualifying season per pitcher: 77.6% (n=134)
+B: Age 29-33, 190+ IP three straight seasons
+   1-yr: 79.2%  (126/159, 82 pitchers)  95% CI 72.3%-84.8%
+   2-yr: 59.2%  (87/147, 75 pitchers)  95% CI 51.1%-66.8%
+   3-yr: 40.3%  (56/139, 70 pitchers)  95% CI 32.5%-48.6%
+   1-yr mix: {'1 Available (25+ GS)': 126, '2 Partial (<25 GS)': 31, '3 Missed season (returned later)': 1, '4 No MLB return': 1}  median IP next 202
+   first qualifying season per pitcher: 79.3% (n=82)
+C: Cohort B, 2005-2018 seasons only
+   1-yr: 78.9%  (71/90, 44 pitchers)  95% CI 69.4%-86.0%
+   2-yr: 62.1%  (54/87, 43 pitchers)  95% CI 51.6%-71.5%
+   3-yr: 44.0%  (37/84, 43 pitchers)  95% CI 33.9%-54.7%
+   1-yr mix: {'1 Available (25+ GS)': 71, '2 Partial (<25 GS)': 18, '3 Missed season (returned later)': 1}  median IP next 201
+   first qualifying season per pitcher: 75.0% (n=44)
+
+=== SENSITIVITY: one criterion at a time, Cohort B, 1-year rate ===
+Outcome: next-season GS threshold (20 to 30): 84.3% (n=159) to 66.0% (n=159)  swing 18.2%
+Cohort: IP floor (180 to 210): 75.8% (n=227) to 89.1% (n=55)  swing 13.3%
+Cohort: consecutive heavy seasons (1 to 3): 74.9% (n=454) to 79.2% (n=159)  swing 4.4%
+Cohort: age window (31 only to 28-34): 83.3% (n=36) to 81.6% (n=228)  swing 1.8%
+Cohort: era (1990+ to 2005+): 79.2% (n=159) to 78.9% (n=90)  swing 0.4%
+Largest mover: Outcome: next-season GS threshold (20 to 30)
+
+=== SWEEP: GS threshold 20..32, 1-year and 3-year rates ===
+ gs_threshold  REF_1yr  REF_3yr  A_1yr  A_3yr  B_1yr  B_3yr  C_1yr  C_3yr
+           20    0.686    0.314  0.829  0.459  0.843  0.496  0.833  0.571
+           21    0.673    0.300  0.819  0.443  0.836  0.468  0.822  0.524
+           22    0.658    0.285  0.810  0.426  0.830  0.446  0.822  0.488
+           23    0.643    0.273  0.790  0.415  0.811  0.446  0.811  0.488
+           24    0.620    0.260  0.771  0.404  0.805  0.439  0.811  0.476
+           25    0.603    0.244  0.757  0.372  0.792  0.403  0.789  0.440
+           26    0.580    0.230  0.752  0.350  0.774  0.388  0.756  0.429
+           27    0.543    0.197  0.724  0.301  0.742  0.353  0.733  0.393
+           28    0.517    0.177  0.700  0.268  0.717  0.331  0.711  0.381
+           29    0.483    0.159  0.662  0.246  0.692  0.309  0.689  0.357
+           30    0.442    0.134  0.633  0.213  0.660  0.295  0.656  0.333
+           31    0.385    0.100  0.586  0.191  0.616  0.259  0.611  0.274
+           32    0.317    0.069  0.490  0.120  0.547  0.180  0.533  0.167
+
+=== ALTERNATIVE OUTCOME DEFINITIONS, 1-year, each cohort ===
+{'cohort': 'REF', 'n': 1021, 'gs25': 0.6033300685602351, 'ip150': 0.5905974534769833, 'ip180': 0.41821743388834476, 'gs25_and_ip150': 0.5768854064642507, 'any_mlb': 0.951028403525955}
+{'cohort': 'A', 'n': 210, 'gs25': 0.7571428571428571, 'ip150': 0.7619047619047619, 'ip180': 0.6333333333333333, 'gs25_and_ip150': 0.7476190476190476, 'any_mlb': 0.9952380952380953}
+{'cohort': 'B', 'n': 159, 'gs25': 0.7924528301886793, 'ip150': 0.7924528301886793, 'ip180': 0.660377358490566, 'gs25_and_ip150': 0.779874213836478, 'any_mlb': 0.9874213836477987}
+{'cohort': 'C', 'n': 90, 'gs25': 0.7888888888888889, 'ip150': 0.7777777777777778, 'ip180': 0.6555555555555556, 'gs25_and_ip150': 0.7666666666666667, 'any_mlb': 0.9888888888888889}
+
+Check: Cohort B rows whose outcome season is 1995 (144 games, kept): 0; reference cohort 1-yr rate without them: 60.1%
+Survivorship: 173 of 1092 age 29-33 starter-seasons (15.8%) clear the 3-year 190 IP bar
+
+Chart written: outputs/availability_by_horizon.png

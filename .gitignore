@@ -1,0 +1,8 @@
+# downloaded data (rebuilt by each project's fetch_data.py)
+**/data/raw/
+**/data/lahman_cache/
+fourth-down-decision-chart/data/processed/pbp_clean.csv.gz
+__pycache__/
+*.pyc
+.DS_Store
+~$*

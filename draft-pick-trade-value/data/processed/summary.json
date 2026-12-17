@@ -1,0 +1,54 @@
+{
+  "params": {
+    "a": 64.29151749255584,
+    "b": 0.0648467501287603,
+    "c": 0.6636085864174756
+  },
+  "base_r": 0.25,
+  "values": {
+    "9": 49.68409865875637,
+    "15": 44.24642487855374,
+    "26": 37.13004978625767,
+    "55": 25.744478085460997,
+    "79": 19.990919925137497,
+    "115": 14.306911647584684
+  },
+  "base": {
+    "hold": 44.24642487855374,
+    "down_received": 57.72563225462647,
+    "down_surplus": 13.47920737607273,
+    "up_received": 49.68409865875637,
+    "up_given": 75.68287412175897,
+    "up_surplus": -25.998775463002602
+  },
+  "jj": {
+    "offer1_give": 1050,
+    "offer1_get_undiscounted": 1050,
+    "offer1_get_one_round_lower": 855,
+    "offer2_get": 1350,
+    "offer2_give_undiscounted": 1309
+  },
+  "breakeven": {
+    "gap_15_minus_26": 7.116375092296067,
+    "breakeven_discount_rate": 2.617639282860602,
+    "breakeven_share_of_avg_55": 0.27642335838670534,
+    "breakeven_2027_slot_at_base_r": 173.47636888724207,
+    "hold_player_premium_needed": 0.3046394689078282,
+    "hold_player_must_play_like_pick": 3.148694059818567,
+    "offer2_value_needed_at_9": 75.68287412175897,
+    "offer2_premium_needed_at_9": 0.52328161655038,
+    "offer2_premium_needed_if_future_free": 0.2929155713358198
+  },
+  "bootstrap": {
+    "n": 2000.0,
+    "down_p05": 12.161024055398746,
+    "down_p50": 13.51824513002316,
+    "down_p95": 14.873850665489655,
+    "P_down_gt_0": 1.0,
+    "up_p05": -27.917194607176928,
+    "up_p95": -24.13012445358379,
+    "P_up_gt_0": 0.0,
+    "be_r_p05": 2.1603398768175897
+  },
+  "n_mature_players": 4068
+}

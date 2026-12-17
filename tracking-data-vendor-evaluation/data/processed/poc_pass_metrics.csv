@@ -1,0 +1,7 @@
+event_id,possession_id,passer,receiver,start_x,start_y,end_x,end_y,metres_forward,pass_length_m,goal_side_before,goal_side_after,defenders_bypassed,space_at_arrival_m,pressure_on_passer_m
+E0001,M001_P001,A06,A07,-15,2,-8.0,-12,7.0,15.7,7,7,0,8.5,7.7
+E0003,M001_P001,A07,A09,4,-15,18.0,-18,14.0,14.3,7,4,3,8.1,1.4
+E0005,M001_P001,A09,A10,30,-18,35.0,0,5.0,18.7,4,0,4,5.3,1.5
+E0014,M001_P003,A04,A06,-42,5,-15.0,2,27.0,27.2,10,7,3,7.0,11.9
+E0016,M001_P003,A06,A11,-5,-3,22.0,18,27.0,34.2,7,4,3,5.9,10.3
+E0018,M001_P003,A11,A10,38,15,42.0,-3,4.0,18.4,0,0,0,7.3,5.9

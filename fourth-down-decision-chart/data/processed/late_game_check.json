@@ -1,0 +1,62 @@
+{
+ "Q4 6-10 min, trailing by 4": {
+  "share_changed": 0.27554605162669926,
+  "share_GO_normal": 0.5068733771192913,
+  "share_GO_late": 0.7824194287459906,
+  "share_FG_normal": 0.15266534290514738,
+  "share_FG_late": 0.04994654040018329,
+  "share_PUNT_normal": 0.3404612799755613,
+  "share_PUNT_late": 0.1676340308538262,
+  "go_4th_and_1_from_yl_up_to": 99,
+  "go_4th_and_3_from_yl_up_to": 99,
+  "go_4th_and_5_from_yl_up_to": 99
+ },
+ "Q4 6-10 min, trailing by 7": {
+  "share_changed": 0.34206506797006264,
+  "share_GO_normal": 0.5068733771192913,
+  "share_GO_late": 0.8247288834580724,
+  "share_FG_normal": 0.15266534290514738,
+  "share_FG_late": 0.16190621658775012,
+  "share_PUNT_normal": 0.3404612799755613,
+  "share_PUNT_late": 0.013364899954177487,
+  "go_4th_and_1_from_yl_up_to": 99,
+  "go_4th_and_3_from_yl_up_to": 99,
+  "go_4th_and_5_from_yl_up_to": 99
+ },
+ "Q4 6-10 min, leading by 4": {
+  "share_changed": 0.11272338475637697,
+  "share_GO_normal": 0.5068733771192913,
+  "share_GO_late": 0.516419734229418,
+  "share_FG_normal": 0.15266534290514738,
+  "share_FG_late": 0.2038338170154269,
+  "share_PUNT_normal": 0.3404612799755613,
+  "share_PUNT_late": 0.27974644875515503,
+  "go_4th_and_1_from_yl_up_to": 99,
+  "go_4th_and_3_from_yl_up_to": 97,
+  "go_4th_and_5_from_yl_up_to": 96
+ },
+ "Q4 6-10 min, leading by 7": {
+  "share_changed": 0.24285932488162518,
+  "share_GO_normal": 0.5068733771192913,
+  "share_GO_late": 0.5155032839468459,
+  "share_FG_normal": 0.15266534290514738,
+  "share_FG_late": 0.2730258133496258,
+  "share_PUNT_normal": 0.3404612799755613,
+  "share_PUNT_late": 0.21147090270352834,
+  "go_4th_and_1_from_yl_up_to": 99,
+  "go_4th_and_3_from_yl_up_to": 98,
+  "go_4th_and_5_from_yl_up_to": 73
+ },
+ "Q4 6-10 min, tied": {
+  "share_changed": 0.188177791354819,
+  "share_GO_normal": 0.5068733771192913,
+  "share_GO_late": 0.33099129372231556,
+  "share_FG_normal": 0.15266534290514738,
+  "share_FG_late": 0.3032686726745074,
+  "share_PUNT_normal": 0.3404612799755613,
+  "share_PUNT_late": 0.36574003360317703,
+  "go_4th_and_1_from_yl_up_to": 99,
+  "go_4th_and_3_from_yl_up_to": 60,
+  "go_4th_and_5_from_yl_up_to": 60
+ }
+}

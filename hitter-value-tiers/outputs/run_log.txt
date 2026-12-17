@@ -1,0 +1,44 @@
+pool wOBA 0.333 (n=209, 114160 PA)
+Tier cut RAR (95th,75th,25th) A: [np.float64(54.7), np.float64(34.2), np.float64(14.0)]  B: [np.float64(52.1), np.float64(34.4), np.float64(14.0)]
+                 PA   RAA  RAA_600   RAR  RAR_600  SE_600                           tier  RAR_B                         tier_B
+player                                                                                                                        
+Jose Ramirez    691  12.5     10.9  44.2     38.4    10.7  Tier 2 - Top-quartile regular   35.3  Tier 2 - Top-quartile regular
+Kyle Schwarber  720   8.2      6.9  41.2     34.4    11.5  Tier 2 - Top-quartile regular   40.4  Tier 2 - Top-quartile regular
+Luis Arraez     617  17.9     17.4  46.2     44.9    10.0  Tier 2 - Top-quartile regular   42.7  Tier 2 - Top-quartile regular
+
+Pool RAR percentiles (A): {0.1: 4.2, 0.25: 14.0, 0.5: 23.3, 0.75: 34.2, 0.9: 43.5, 0.95: 54.7}
+Pool RAA/600 percentiles (A): {0.1: -21.3, 0.25: -11.6, 0.5: -1.6, 0.75: 7.9, 0.9: 15.9, 0.95: 30.9}
+
+Components of RAA (A weights):
+                singles  doubles+triples    HR  walks+HBP  SB/CS   RAA
+Jose Ramirez        4.9              6.4  -0.2       -0.5    1.9  12.5
+Kyle Schwarber    -41.2            -17.9  36.3       33.3   -2.3   8.2
+Luis Arraez        51.5              1.6 -19.1      -14.5   -1.5  17.9
+
+Sensitivity (RAR / tier):
+player                       Jose Ramirez  Kyle Schwarber  Luis Arraez
+weights            repl_gap                                           
+A: reference sheet 15                38.4            35.2         41.1
+                   20                44.2            41.2         46.2
+                   25                50.0            47.2         51.4
+B: FanGraphs 2023  15                29.6            34.4         37.5
+                   20                35.3            40.4         42.7
+                   25                41.1            46.4         47.8
+player                                        Jose Ramirez                 Kyle Schwarber                    Luis Arraez
+weights            repl_gap                                                                                             
+A: reference sheet 15        Tier 2 - Top-quartile regular  Tier 2 - Top-quartile regular  Tier 2 - Top-quartile regular
+                   20        Tier 2 - Top-quartile regular  Tier 2 - Top-quartile regular  Tier 2 - Top-quartile regular
+                   25        Tier 2 - Top-quartile regular  Tier 2 - Top-quartile regular  Tier 2 - Top-quartile regular
+B: FanGraphs 2023  15             Tier 3 - Average regular  Tier 2 - Top-quartile regular  Tier 2 - Top-quartile regular
+                   20        Tier 2 - Top-quartile regular  Tier 2 - Top-quartile regular  Tier 2 - Top-quartile regular
+                   25        Tier 2 - Top-quartile regular  Tier 2 - Top-quartile regular  Tier 2 - Top-quartile regular
+
+Set A with IBB=0 (isolates IBB effect), RAR: {'Jose Ramirez': np.float64(40.6), 'Kyle Schwarber': np.float64(40.7), 'Luis Arraez': np.float64(44.8)}
+
+Target IBB counts: {'Jose Ramirez': {'intentional_walks': 22, 'walks': 73, 'strikeouts': 73, 'grounded_into_dp': 8}, 'Kyle Schwarber': {'intentional_walks': 5, 'walks': 126, 'strikeouts': 215, 'grounded_into_dp': 4}, 'Luis Arraez': {'intentional_walks': 10, 'walks': 35, 'strikeouts': 34, 'grounded_into_dp': 18}}
+Jose Ramirez RAR pctile in pool: 90%  RAA/600 pctile: 81%  SE(total RAR)=12.4
+Kyle Schwarber RAR pctile in pool: 86%  RAA/600 pctile: 72%  SE(total RAR)=13.8
+Luis Arraez RAR pctile in pool: 92%  RAA/600 pctile: 91%  SE(total RAR)=10.3
+pool GIDP/PA 0.0193 ; expected GIDP for targets: {'Jose Ramirez': np.float64(13.3), 'Kyle Schwarber': np.float64(13.9), 'Luis Arraez': np.float64(11.9)}
+K excess vs pool: {'Jose Ramirez': np.float64(-75.6), 'Kyle Schwarber': np.float64(60.2), 'Luis Arraez': np.float64(-98.7)}
+pool IBB/PA 0.0031 ; K% pool 0.215

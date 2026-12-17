@@ -1,0 +1,9 @@
+{
+  "note": "Hypothetical composite starting pitcher used to illustrate the method. Not a real player. Innings are true decimal innings (218.3 = 218 and 1/3).",
+  "recent_seasons": [
+    {"season": 2023, "age": 29, "GS": 33, "IP": 218.3},
+    {"season": 2024, "age": 30, "GS": 32, "IP": 201.7},
+    {"season": 2025, "age": 31, "GS": 33, "IP": 217.7}
+  ],
+  "profile": {"age": 31, "last_IP": 217.7, "min_IP_last3": 201.7, "min_GS_last3": 32, "IP_3yr": 637.7}
+}

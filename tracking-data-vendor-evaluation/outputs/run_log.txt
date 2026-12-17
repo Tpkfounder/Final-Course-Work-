@@ -1,0 +1,27 @@
+Loaded tracking (8888, 14) events (24, 16)
+Schema checks: {"tracking_rows": 8888, "tracking_cols": 14, "event_rows": 24, "frames": 404, "players_every_frame": true, "timestamp_equals_frame_over_10": true, "positions_missing": 0, "within_pitch": true, "event_id_missing_rows": 2288, "ball_matches_event_start_end": true}
+QA findings: {"gk_mean_x": {"TEAM_A": -45.6, "TEAM_B": 43.8}, "shots": [{"event_id": "E0006", "possession_id": "M001_P001", "team_id": "TEAM_A", "end_x": 52.5, "outcome": "on_target", "expected_goal_x": 52.5, "direction_ok": true}, {"event_id": "E0012", "possession_id": "M001_P002", "team_id": "TEAM_B", "end_x": 52.5, "outcome": "off_target", "expected_goal_x": -52.5, "direction_ok": false}, {"event_id": "E0019", "possession_id": "M001_P003", "team_id": "TEAM_A", "end_x": 52.5, "outcome": "goal", "expected_goal_x": 52.5, "direction_ok": true}], "team_b_goal_kick_x": -50.0, "teleports_over_3m_per_frame": 86, "teleport_max_m": 95.1, "teleports_by_team": {"TEAM_B": 45, "TEAM_A": 41}, "median_speed_raw": 9.8, "median_speed_smooth": 4.4, "share_frames_over_sprint_cap_raw": 0.361}
+POC table
+event_id possession_id passer receiver  start_x  start_y  end_x  end_y  metres_forward  pass_length_m  goal_side_before  goal_side_after  defenders_bypassed  space_at_arrival_m  pressure_on_passer_m
+   E0001     M001_P001    A06      A07      -15        2   -8.0    -12             7.0           15.7                 7                7                   0                 8.5                   7.7
+   E0003     M001_P001    A07      A09        4      -15   18.0    -18            14.0           14.3                 7                4                   3                 8.1                   1.4
+   E0005     M001_P001    A09      A10       30      -18   35.0      0             5.0           18.7                 4                0                   4                 5.3                   1.5
+   E0014     M001_P003    A04      A06      -42        5  -15.0      2            27.0           27.2                10                7                   3                 7.0                  11.9
+   E0016     M001_P003    A06      A11       -5       -3   22.0     18            27.0           34.2                 7                4                   3                 5.9                  10.3
+   E0018     M001_P003    A11      A10       38       15   42.0     -3             4.0           18.4                 0                0                   0                 7.3                   5.9
+Spearman rank corr, metres forward vs defenders bypassed: 0.28
+Robustness (defenders bypassed by smoothing window / buffer)
+ window_frames  buffer_m  bypassed_E0001  bypassed_E0003  bypassed_E0005  bypassed_E0014  bypassed_E0016  bypassed_E0018  E0005_goal_side_after  E0018_goal_side_before
+             0       0.0               0               3               4               3               3               0                      0                       0
+             0       1.0               0               2               2               3               3               0                      0                       0
+             0       2.0               0               1               0               3               3               0                      0                       0
+             2       0.0               0               3               3               3               3               0                      0                       0
+             2       1.0               0               1               2               3               3               0                      0                       0
+             2       2.0               0               1               0               3               3               0                      0                       0
+             5       0.0               0               3               2               3               3               0                      0                       0
+             5       1.0               0               1               2               3               3               0                      0                       0
+             5       2.0               0               1               0               3               3               0                      0                       0
+Robustness summary: {"E0005_arrives_behind_all_outfield_in_all_settings": true, "E0005_bypassed_range": [0, 4], "E0005_bypassed_at_least_2_when_buffer_le_1m": true, "E0018_bypassed_always_0": true, "E0014_E0016_always_3": true}
+Size and scale: {"sample_seconds": 40.4, "sample_rows": 8888, "csv_bytes_per_row": 74.8, "parquet_bytes_per_row_sample": 8.0, "match_minutes": 96, "entities": 23, "matches_per_season": 380, "seasons": 4, "parquet_bytes_per_row": 20, "raw_xml_multiple": 8, "rows_per_match": 1324800, "rows_per_season": 503424000, "total_rows_4_seasons": 2013696000, "parquet_gb_4_seasons": 40.27392, "csv_gb_4_seasons": 150.6, "raw_xml_gb_4_seasons": 1205.0}
+Cost low: year1 308,528  steady 309,128  internal y1 68,528
+Cost high: year1 439,414  steady 428,414  internal y1 199,414
